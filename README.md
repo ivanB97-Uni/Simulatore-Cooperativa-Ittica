@@ -23,6 +23,4 @@ Esegui:
 
 python3 -m cooperativa_ittica
 
-Note tecniche
 
-Gli import sono impostati come cooperativa_ittica.<modulo>..., quindi l’esecuzione consigliata è con python -m cooperativa_ittica.
